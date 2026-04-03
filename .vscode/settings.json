@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^ls /Users/a1-6/Desktop/cxa/my-ai-chat/node_modules/next/dist/ 2>/dev/null \\| head -20 && node -e \"const pkg = require\\('/Users/a1-6/Desktop/cxa/my-ai-chat/node_modules/next/package\\.json'\\); console\\.log\\(pkg\\.version\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
